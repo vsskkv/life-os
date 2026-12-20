@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#193749"/><stop offset="1" stop-color="#07151f"/></linearGradient>
+    <path id="leaf" d="M24 -24C5 -235 113 -334 318 -318C334 -113 235 -5 24 -24"/>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#night)"/>
+  <g transform="translate(512 512)">
+    <use href="#leaf" fill="#93d9ff"/>
+    <use href="#leaf" transform="rotate(90)" fill="#a3e7ac"/>
+    <use href="#leaf" transform="rotate(180)" fill="#ffd873"/>
+    <use href="#leaf" transform="rotate(270)" fill="#ff9b66"/>
+  </g>
+</svg>
